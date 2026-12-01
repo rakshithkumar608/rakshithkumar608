@@ -3,30 +3,15 @@
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
   <img alt="rakshithkumar608's GitHub profile" src="dark_mode.svg" />
 </picture>
+
+
 # Hi, I'm Rakshith Kumar B
 
-**Full-Stack & Mobile Developer | Software Developer | Agentic AI | Building Developer Tools & Intelligent Systems**
+**Full-Stack Developer | Backend Engineering | Agentic AI**
 
-I'm a software developer focused on building scalable backend systems, modern full-stack applications, and intelligent AI-powered solutions.
+Co-Founder at **Nexiv**, focused on building scalable backend systems, modern full-stack applications, developer tools, and intelligent AI-powered products.
 
-My interests include AI infrastructure, developer tools, system architecture, agentic workflows, and open-source development.
-
-Currently exploring advanced AI systems, backend architecture, and building software that solves real-world problems.
-
-<div align="left">
-  <img align="right" width="350" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" />
-
-  <p>
-    I'm a frontend developer who loves turning ideas into smooth, functional, and visually engaging digital experiences.  
-    From sleek UIs to scalable APIs, I build interactive websites in frontend and i love to building in the cool stuff.
-  </p>
-
-  <p>
-    <img src="https://img.shields.io/badge/🌍_India-1e1e2e?style=for-the-badge" />
-    <a href="mailto:rakshithkumarb089@gmail.com"><img src="https://img.shields.io/badge/📧rakshithkumarb089@gmail.com-1e1e2e?style=for-the-badge" /></a>
-    <img src="https://img.shields.io/badge/🤝_Open_to_Collab_(Web_Development)-1e1e2e?style=for-the-badge" />
-    <img src="https://img.shields.io/badge/🥷_Vigilante_(Secret)-1e1e2e?style=for-the-badge" />
-  </p>
+Passionate about AI infrastructure, software architecture, automation, and solving real-world engineering problems.
 
 ## 🌐 Connect With Me
 
@@ -48,55 +33,136 @@ Currently exploring advanced AI systems, backend architecture, and building soft
   </a>
 </p>
 
+## 🛠️ Technical Skills
 
-</div>
+<h3 align="center">Programming Languages</h3>
 
-<br clear="all" />
-
-
-## 🛠️ Skills
 <p align="center">
-<table>
-<tr>
-<td width="50%" align="center">
-<h3>💻 Programming Languages</h3>
-
- <img src="https://skillicons.dev/icons?i=html,css,js,python,dart,c,typescript" />
-<br/><br/>
-
-</td>
-
-<td width="50%" align="center">
-   <h3>📚 Frameworks & Libraries</h3>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,flutter,nextjs,tailwind,bootstrap" />
-</td>
-
-
-
-</tr>
-<tr>
-<td width="50%" align="center">
-  <h3>🗄️ Databases</h3>
-    <img src="https://skillicons.dev/icons?i=mongodb,firebase,mysql,postgresql" />
-<br/><br/>
-
-</td>
-
-<td width="50%" align="center">
-    <h3>🧰 Tools & Platforms</h3>
-    <img src="https://skillicons.dev/icons?i=git,figma,vscode,gcp,postman,andriodstudio" />
-</td>
-</tr>
-</table>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,c,dart&theme=dark" alt="Programming Languages"/>
 </p>
+
+<p align="center">
+  Python · JavaScript · TypeScript · C · Dart
+</p>
+
+---
+
+<h3 align="center">Frontend Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap&theme=dark" alt="Frontend Development"/>
+</p>
+
+<p align="center">
+  React · Next.js · HTML5 · CSS3 · Tailwind CSS · Bootstrap
+</p>
+
+---
+
+<h3 align="center">Backend Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="Backend Development"/>
+</p>
+
+<p align="center">
+  Node.js · Express.js · FastAPI
+</p>
+
+---
+
+<h3 align="center">Mobile Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react&theme=dark" height="48" alt="React Native"/>
+  <img src="https://cdn.simpleicons.org/expo/FFFFFF" width="40" height="48" alt="Expo"/>
+  <img src="https://skillicons.dev/icons?i=flutter&theme=dark" height="48" alt="Flutter"/>
+</p>
+
+<p align="center">
+  React Native · Expo · Flutter
+</p>
+
+---
+
+<h3 align="center">AI & Agentic Engineering</h3>
+
+<p align="center">
+  <img src="https://cdn.simpleicons.org/langchain/1C9C8C" width="42" height="48" alt="LangChain"/>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/langgraph/1C9C8C" width="42" height="48" alt="LangGraph"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge" height="30" alt="OpenAI"/>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="42" height="48" alt="Gemini"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=for-the-badge" height="30" alt="CrewAI"/>
+</p>
+
+<p align="center">
+  LangChain · LangGraph · OpenAI · Gemini · CrewAI
+</p>
+
+<p align="center">
+  RAG · AI Agents · Embeddings · Tool Calling · Multi-Agent Systems
+</p>
+
+---
+
+<h3 align="center">Databases & Vector Search</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase,firebase&theme=dark" height="48" alt="Databases"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" alt="FAISS"/>
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" alt="Qdrant"/>
+</p>
+
+<p align="center">
+  PostgreSQL · MongoDB · MySQL · Supabase · Firebase · FAISS · Qdrant
+</p>
+
+---
+
+<h3 align="center">Developer Tools & Platforms</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,vercel,gcp,figma,vscode&theme=dark" alt="Developer Tools"/>
+</p>
+
+<p align="center">
+  Git · GitHub · GitHub Actions · Postman · Vercel · Google Cloud · Figma · VS Code
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Technologies |
+| :--- | :--- | :--- |
+| **[TraceReplay](https://github.com/rakshithkumar608/TraceReplay)** | Open-source LLM observability, execution tracing, debugging and replay framework. | Python, PostgreSQL, Supabase |
+| **Threadline** | AI-powered team collaboration and project management platform. Currently in development. | React Native, Expo, TypeScript, Supabase |
 
 ## 📊 GitHub Stats
 
-<img src="https://streak-stats.demolab.com?user=rakshithkumar608&theme=tokyonight&hide_border=true&cache_bust=1"/>
-
-
+<p align="center">
+  <a href="https://github.com/rakshithkumar608">
+    <img src="https://streak-stats.demolab.com?user=rakshithkumar608&theme=tokyonight&hide_border=true&border_radius=6" width="100%" alt="GitHub Streak Stats"/>
+  </a>
+</p>
 
 ## 📈 Contribution Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=rakshithkumar608&theme=tokyo-night&hide_border=true"/>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rakshithkumar608&theme=tokyo-night&hide_border=true&area=true&radius=6" width="100%" alt="GitHub Contribution Graph"/>
+</p>
 
+---
+
+<p align="center">
+  <i>Build with purpose. Engineer with precision.</i>
+</p>
+
+  
