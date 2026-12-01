@@ -3,12 +3,15 @@
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
   <img alt="rakshithkumar608's GitHub profile" src="dark_mode.svg" />
 </picture>
-<h1 align="left">
-  <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="28" />
-   Hi, I'm <strong>Rakshith Kumar.B</strong>
-</h1>
+# Hi, I'm Rakshith Kumar B
 
-<h3>Full Stack web developer| MERN • Python Agentic AI  •  React Native</h3>
+**Full-Stack & Mobile Developer | Software Developer | Agentic AI | Building Developer Tools & Intelligent Systems**
+
+I'm a software developer focused on building scalable backend systems, modern full-stack applications, and intelligent AI-powered solutions.
+
+My interests include AI infrastructure, developer tools, system architecture, agentic workflows, and open-source development.
+
+Currently exploring advanced AI systems, backend architecture, and building software that solves real-world problems.
 
 <div align="left">
   <img align="right" width="350" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" />
