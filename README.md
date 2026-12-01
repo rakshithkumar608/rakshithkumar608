@@ -42,11 +42,11 @@ Currently exploring advanced agentic AI systems, backend architecture, and AI-po
 <h3 align="center">Programming Languages</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,c,dart&theme=dark" alt="Programming Languages"/>
+  <img src="https://skillicons.dev/icons?i=python,js,ts&theme=dark" alt="Programming Languages"/>
 </p>
 
 <p align="center">
-  <sub>Python · JavaScript · TypeScript · C · Dart</sub>
+  <sub>Python · JavaScript · TypeScript</sub>
 </p>
 
 ---
@@ -85,12 +85,11 @@ Currently exploring advanced agentic AI systems, backend architecture, and AI-po
   <img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="React Native"/>
   &nbsp;
   <img src="https://cdn.simpleicons.org/expo/FFFFFF" width="42" height="48" alt="Expo"/>
-  &nbsp;
-  <img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="48" height="48" alt="Flutter"/>
+  
 </p>
 
 <p align="center">
-  <sub>React Native · Expo · Flutter</sub>
+  <sub>React Native · Expo </sub>
 </p>
 
 ---
@@ -122,13 +121,13 @@ Currently exploring advanced agentic AI systems, backend architecture, and AI-po
 <h3 align="center">Databases & Vector Search</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase,firebase&theme=dark" height="48" alt="Databases"/>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,supabase&theme=dark" height="48" alt="Databases"/>
   &nbsp;
   <img src="https://cdn.simpleicons.org/qdrant/DC244C" width="42" height="48" alt="Qdrant"/>
 </p>
 
 <p align="center">
-  <sub>PostgreSQL · MongoDB · MySQL · Supabase · Firebase · Qdrant</sub>
+  <sub>PostgreSQL · MongoDB · MySQL · Supabase · Qdrant</sub>
 </p>
 
 <p align="center">
@@ -140,11 +139,11 @@ Currently exploring advanced agentic AI systems, backend architecture, and AI-po
 <h3 align="center">Developer Tools & Platforms</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,vercel,gcp,figma,vscode&theme=dark" alt="Developer Tools"/>
+  <img src="https://skillicons.dev/icons?i=git,github,githubactions,postman,vercel,figma,vscode&theme=dark" alt="Developer Tools"/>
 </p>
 
 <p align="center">
-  <sub>Git · GitHub · GitHub Actions · Postman · Vercel · Google Cloud · Figma · VS Code</sub>
+  <sub>Git · GitHub · GitHub Actions · Postman · Vercel ·  Figma · VS Code</sub>
 </p>
 
 ---
