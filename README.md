@@ -138,31 +138,20 @@ Passionate about AI infrastructure, software architecture, automation, and solvi
 
 ---
 
-## 🚀 Featured Projects
 
-| Project | Description | Technologies |
-| :--- | :--- | :--- |
-| **[TraceReplay](https://github.com/rakshithkumar608/TraceReplay)** | Open-source LLM observability, execution tracing, debugging and replay framework. | Python, PostgreSQL, Supabase |
-| **Threadline** | AI-powered team collaboration and project management platform. Currently in development. | React Native, Expo, TypeScript, Supabase |
+## Featured Projects
 
-## 📊 GitHub Stats
+### [TraceReplay](https://github.com/rakshithkumar608/TraceReplay)
 
-<p align="center">
-  <a href="https://github.com/rakshithkumar608">
-    <img src="https://streak-stats.demolab.com?user=rakshithkumar608&theme=tokyonight&hide_border=true&border_radius=6" width="100%" alt="GitHub Streak Stats"/>
-  </a>
-</p>
+**Open-source AI Observability & Debugging**
 
-## 📈 Contribution Graph
+A developer-focused framework for LLM execution tracing, debugging, observability and replay.
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rakshithkumar608&theme=tokyo-night&hide_border=true&area=true&radius=6" width="100%" alt="GitHub Contribution Graph"/>
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-181818?style=flat-square&logo=supabase&logoColor=3FCF8E)
+
+[View Repository →](https://github.com/rakshithkumar608/TraceReplay)
 
 ---
 
-<p align="center">
-  <i>Build with purpose. Engineer with precision.</i>
-</p>
-
-  
